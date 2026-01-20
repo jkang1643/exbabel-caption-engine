@@ -1,6 +1,6 @@
 {
     "name": "@jkang1643/caption-engine",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Framework-agnostic caption client engine for real-time translation apps",
     "type": "module",
     "main": "dist/index.js",
