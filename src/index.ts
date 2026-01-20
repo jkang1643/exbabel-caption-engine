@@ -35,6 +35,7 @@
 
 // Core engine
 export { CaptionClientEngine } from './CaptionClientEngine.js';
+export { SentenceSegmenter } from './SentenceSegmenter.js';
 
 // Types
 export type {
