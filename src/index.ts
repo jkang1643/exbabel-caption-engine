@@ -5,7 +5,7 @@
  * 
  * @example Browser usage with auto-connect
  * ```typescript
- * import { CaptionClientEngine } from '@exbabel/caption-engine';
+ * import { CaptionClientEngine } from '@jkang1643/caption-engine';
  * 
  * const engine = new CaptionClientEngine({
  *   segmenter: new SentenceSegmenter(),
@@ -18,7 +18,7 @@
  * 
  * @example Manual WebSocket usage (Node.js/Electron main)
  * ```typescript
- * import { CaptionClientEngine } from '@exbabel/caption-engine';
+ * import { CaptionClientEngine } from '@jkang1643/caption-engine';
  * import WebSocket from 'ws';
  * 
  * const engine = new CaptionClientEngine({ segmenter, lang: 'es' });

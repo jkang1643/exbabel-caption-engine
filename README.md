@@ -1,4 +1,4 @@
-# @exbabel/caption-engine
+# @jkang1643/caption-engine
 
 Framework-agnostic caption client engine for real-time translation apps. Extracted from the Exbabel web app for reuse in web and Electron applications.
 
@@ -8,10 +8,10 @@ Framework-agnostic caption client engine for real-time translation apps. Extract
 
 ```bash
 # Add .npmrc to your project root:
-echo "@exbabel:registry=https://npm.pkg.github.com" >> .npmrc
+echo "@jkang1643:registry=https://npm.pkg.github.com" >> .npmrc
 
 # Install
-npm install @exbabel/caption-engine
+npm install @jkang1643/caption-engine
 ```
 
 ### From Git (development)
@@ -45,7 +45,7 @@ The engine supports three usage patterns depending on your environment:
 Use `connect(url)` for automatic WebSocket management:
 
 ```typescript
-import { CaptionClientEngine } from '@exbabel/caption-engine';
+import { CaptionClientEngine } from '@jkang1643/caption-engine';
 import { SentenceSegmenter } from './utils/sentenceSegmenter';
 
 const engine = new CaptionClientEngine({
@@ -69,7 +69,7 @@ engine.connect('wss://api.exbabel.com/translate?role=listener&sessionId=...');
 Use `connectWithWebSocket(ws)` to inject a custom WebSocket implementation:
 
 ```typescript
-import { CaptionClientEngine } from '@exbabel/caption-engine';
+import { CaptionClientEngine } from '@jkang1643/caption-engine';
 import WebSocket from 'ws'; // npm install ws
 
 const engine = new CaptionClientEngine({
@@ -91,7 +91,7 @@ engine.connectWithWebSocket(ws);
 Manage the WebSocket yourself and call `ingest()` for each event:
 
 ```typescript
-import { CaptionClientEngine } from '@exbabel/caption-engine';
+import { CaptionClientEngine } from '@jkang1643/caption-engine';
 
 const engine = new CaptionClientEngine({ segmenter, lang: 'es' });
 
